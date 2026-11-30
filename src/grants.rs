@@ -359,6 +359,9 @@ mod tests {
 mod proptest_tests {
     use super::*;
     use proptest::prelude::*;
+    // Tests may panic on failure (the Rng::new state constants are
+    // non-zero by construction; the expect is unreachable).
+    #![allow(clippy::expect_used)]
 
     /// Deterministic walk driver: same seed, same operation sequence,
     /// same final state (ADR-0001 replayability requirement). The
