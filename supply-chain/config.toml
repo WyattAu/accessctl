@@ -26,6 +26,10 @@ audit-as-crates-io = true
 version = "1.1.5"
 criteria = "safe-to-deploy"
 
+[[exemptions.algo-rng]]
+version = "0.2.0"
+criteria = "safe-to-run"
+
 [[exemptions.android_system_properties]]
 version = "0.1.6"
 criteria = "safe-to-deploy"

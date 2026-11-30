@@ -360,22 +360,24 @@ mod proptest_tests {
     use super::*;
     use proptest::prelude::*;
 
-    /// Deterministic LCG walk: same seed, same operation sequence,
-    /// same final state (ADR-0001 replayability requirement).
-    struct Rng(u64);
+    /// Deterministic walk driver: same seed, same operation sequence,
+    /// same final state (ADR-0001 replayability requirement). The
+    /// generator itself is the estate canonical (algo-rng, A2 absorb):
+    /// replayability needs determinism, not a hand-rolled algorithm.
+    struct Rng(algo_rng::Xorshift128Plus);
 
     impl Rng {
-        fn next(&mut self) -> u64 {
-            // xorshift64*
-            let mut x = self.0;
-            x ^= x >> 12;
-            x ^= x << 25;
-            x ^= x >> 27;
-            self.0 = x;
-            x.wrapping_mul(0x2545_F491_4F6C_DD1D)
+        fn new(seed: u64) -> Self {
+            Self(
+                algo_rng::Xorshift128Plus::new([
+                    seed ^ 0xD1B5_4A32_D192_ED03,
+                    0x9E37_79B9_7F4A_7C15,
+                ])
+                .expect("non-zero state"),
+            )
         }
         fn below(&mut self, n: u64) -> u64 {
-            if n == 0 { 0 } else { self.next() % n }
+            if n == 0 { 0 } else { self.0.next_u64() % n }
         }
     }
 
@@ -383,7 +385,7 @@ mod proptest_tests {
     /// conservation invariant holds after *every* step, and grant ids
     /// are never reused.
     fn walk(seed: u64, steps: u32) -> bool {
-        let mut rng = Rng(seed ^ 0xD1B5_4A32_D192_ED03);
+        let mut rng = Rng::new(seed);
         let mut l = GrantLedger::new();
         let mut live: Vec<GrantId> = Vec::new();
         for _ in 0..steps {

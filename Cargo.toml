@@ -25,6 +25,8 @@ harness = false
 
 [dev-dependencies]
 proptest = "1"
+# Estate canonical PRNG leaf (L0): the test walk driver (A2 absorb).
+algo-rng = "=0.2.0"
 criterion = { version = "0.5", features = ["html_reports"] }
 
 [features]
