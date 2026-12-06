@@ -1,0 +1,14 @@
+# accessctl
+
+> Role-based access control for Rust: Cedar policy engine integration with typed roles and Axum middleware. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [accessctl](https://docs.rs/accessctl): v0.1.3, Role-based access control for Rust: Cedar policy engine integration with typed roles and Axum middleware
+
+## Docs
+
+- [accessctl site](https://accessctl.wyattau.com/)
+- [Source](https://github.com/WyattAu/accessctl)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
