@@ -1,11 +1,11 @@
-> llms.txt — accessctl: role-based access control for Rust with Cedar
-> policy engine integration, typed roles, Axum middleware, and an X5
-> conservation-spanning grant ledger pilot. Consume README.md for usage,
-> REQUIREMENTS.md for behavior, THREAT-MODEL.md for the security model.
-
 # accessctl
 
-- [README](README.md): usage, features, examples
-- [REQUIREMENTS](REQUIREMENTS.md): REQ anchors and behavior contracts
-- [THREAT-MODEL](THREAT-MODEL.md): trust boundaries and mitigations
-- [CHANGELOG](CHANGELOG.md): versioned release history
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [SECURITY.md](SECURITY.md)
+- [SPEC.md](SPEC.md)
+- [THREAT-MODEL.md](THREAT-MODEL.md)
+- [src](src/)
