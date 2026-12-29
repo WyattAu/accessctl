@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-28T05:01:55Z",
-    "commit": "006c96f",
+    "collected_at": "2026-12-29T05:01:48Z",
+    "commit": "4253f49",
     "families": {
       "bench": {
         "data": {
@@ -11,14 +11,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "accessctl",
-          "downloads": 1029,
-          "downloads_recent": 1013,
+          "downloads": 1050,
+          "downloads_recent": 1034,
           "source": "https://crates.io/crates/accessctl",
           "status": "ok",
           "version_local": "0.2.0",
@@ -27,26 +27,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-28T05:01:48Z",
+        "updated_at": "2026-12-29T05:01:41Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-27T13:08:46Z",
+            "at": "2026-12-28T09:11:56Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.717,
+          "pass_rate": 0.7,
           "repo": "WyattAu/accessctl",
           "runs_completed": 60,
-          "runs_success": 43,
+          "runs_success": 42,
           "source": "https://github.com/WyattAu/accessctl/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-28T05:01:49Z",
+        "updated_at": "2026-12-29T05:01:43Z",
         "ver": 1
       },
       "code": {
@@ -63,7 +63,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-28T05:01:50Z",
+        "updated_at": "2026-12-29T05:01:44Z",
         "ver": 1
       },
       "competitors": {
@@ -72,7 +72,7 @@
             {
               "crate": "accessctl",
               "direct_deps": 6,
-              "downloads": 1029,
+              "downloads": 1050,
               "github": "WyattAu/accessctl",
               "license": "MIT",
               "msrv": "n/a",
@@ -89,7 +89,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "docs": {
@@ -103,12 +103,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 35,
+          "commits_90d": 36,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -117,7 +117,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "graph": {
@@ -176,7 +176,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "platform": {
@@ -195,7 +195,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-28T05:01:50Z",
+        "updated_at": "2026-12-29T05:01:44Z",
         "ver": 1
       },
       "progress": {
@@ -211,7 +211,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-28T05:01:52Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       },
       "secrets": {
@@ -223,7 +223,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-28T05:01:54Z",
+        "updated_at": "2026-12-29T05:01:48Z",
         "ver": 1
       },
       "security": {
@@ -235,7 +235,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-28T05:01:50Z",
+        "updated_at": "2026-12-29T05:01:44Z",
         "ver": 1
       },
       "size": {
@@ -245,7 +245,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-28T05:01:51Z",
+        "updated_at": "2026-12-29T05:01:45Z",
         "ver": 1
       }
     },
@@ -528,7 +528,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/accessctl",
         "unit": "count",
-        "value": 1029
+        "value": 1050
       },
       {
         "label": "measured",
@@ -542,7 +542,7 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/accessctl/actions",
         "unit": "ratio",
-        "value": 0.717
+        "value": 0.7
       },
       {
         "label": "measured",
@@ -648,6 +648,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-28T05:01:55Z",
+  "updated_at": "2026-12-29T05:01:48Z",
   "ver": 1
 }
