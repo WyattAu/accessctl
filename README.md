@@ -15,9 +15,9 @@ Role-based access control for Rust; Cedar policy engine integration with typed r
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.1.3</td><td></td></tr>
-<tr><td>downloads</td><td>1,082</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>1,091</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>70.0 %</td><td><sub>↓</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>71.7 %</td><td><sub>↓</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>60</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
@@ -52,7 +52,7 @@ Role-based access control for Rust; Cedar policy engine integration with typed r
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| accessctl | 0.1.3 | 1082 | 0 | 4 | n/a | 6 | false | false |
+| accessctl | 0.1.3 | 1091 | 0 | 4 | n/a | 6 | false | false |
 </details>
 
 ```mermaid
@@ -77,7 +77,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| accessctl | 0.1.3 | 1082 | 0 | 4 | n/a | 6 | false | false |
+| accessctl | 0.1.3 | 1091 | 0 | 4 | n/a | 6 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
